@@ -186,10 +186,8 @@
     "GREEN_360": "#72D9A0",
     "RED_400": "#ED648B",
     "YELLOW_300": "#E9B66F"
-  },
   "background": {
-    "url": "https://raw.githubusercontent.com/maxencebdr28-debug/Th-me-sombre/main/fond-cyberpunk-purple.png",
-    "blur": 0,
-    "alpha": 0.9
+  "url": "https://raw.githubusercontent.com/maxencebdr28-debug/Th-me-sombre/main/fond_cyberpunk_purple.png",
+  "blur": 0,
+  "alpha": 0.9
   }
-}
