@@ -1,0 +1,68 @@
+
+{
+  "name": "Lavender Tribal",
+  "description": "Lavender Tribal - Purple Text",
+  "authors": [
+    {
+      "name": "Maxence"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": ["#C99FEF", "#49345F", "#C99FEF"],
+    "HEADER_SECONDARY": ["#B995DF", "#60447F", "#B995DF"],
+    "TEXT_NORMAL": ["#D0B0F0", "#49345F", "#D0B0F0"],
+    "TEXT_MUTED": ["#B995DF", "#725A80", "#B995DF"],
+    "TEXT_LINK": ["#D7B5FF", "#70449A", "#D7B5FF"],
+    "INTERACTIVE_NORMAL": ["#C99FEF", "#60447F", "#C99FEF"],
+    "INTERACTIVE_HOVER": ["#E0C5FF", "#70449A", "#E0C5FF"],
+    "INTERACTIVE_ACTIVE": ["#E8D5FF", "#382044", "#E8D5FF"],
+    "INTERACTIVE_MUTED": ["#806C96", "#A58DBD", "#806C96"],
+    "BACKGROUND_PRIMARY": ["#21172D", "#F5EFFB", "#100A18"],
+    "BACKGROUND_SECONDARY": ["#291D38", "#EDE3F5", "#171020"],
+    "BACKGROUND_SECONDARY_ALT": ["#342444", "#E5D8F0", "#21172D"],
+    "BACKGROUND_TERTIARY": ["#1A1224", "#E1D4EC", "#08050D"],
+    "BACKGROUND_ACCENT": ["#49345F", "#C9A8F5", "#49345F"],
+    "BACKGROUND_FLOATING": ["#291D38", "#FFFFFF", "#171020"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#21172D", "#F5EFFB", "#100A18"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#291D38", "#EDE3F5", "#171020"],
+    "BACKGROUND_NESTED_FLOATING": ["#291D38", "#EDE3F5", "#171020"],
+    "BACKGROUND_MESSAGE_HOVER": ["#C9A8F51A", "#49345F1A", "#C9A8F51A"],
+    "BACKGROUND_MODIFIER_HOVER": ["#C9A8F51A", "#49345F1A", "#C9A8F51A"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["#C9A8F533", "#49345F33", "#C9A8F533"],
+    "BACKGROUND_MODIFIER_SELECTED": ["#C9A8F54D", "#49345F33", "#C9A8F54D"],
+    "BACKGROUND_MODIFIER_ACCENT": ["#C9A8F533", "#49345F33", "#C9A8F533"],
+    "CHANNELS_DEFAULT": ["#C99FEF", "#60447F", "#C99FEF"],
+    "CHANNEL_ICON": ["#D0B0F0", "#70449A", "#D0B0F0"],
+    "CHANNELTEXTAREA_BACKGROUND": ["#342444", "#E5D8F0", "#21172D"],
+    "CHAT_BACKGROUND": ["#21172D", "#F5EFFB", "#100A18"],
+    "KEYBOARD": ["#291D38", "#EDE3F5", "#171020"],
+    "SCROLLBAR_THIN_THUMB": ["#806C96", "#A58DBD", "#806C96"],
+    "SCROLLBAR_THIN_TRACK": ["transparent", "transparent", "transparent"],
+    "SCROLLBAR_AUTO_THUMB": ["#806C96", "#A58DBD", "#806C96"],
+    "SCROLLBAR_AUTO_TRACK": ["#21172D", "#F5EFFB", "#100A18"]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#FFF9FF",
+    "PRIMARY_200": "#F1E8FA",
+    "PRIMARY_300": "#DCCBEF",
+    "PRIMARY_400": "#D0BFE3",
+    "PRIMARY_500": "#A58DBD",
+    "PRIMARY_600": "#806C96",
+    "PRIMARY_700": "#49345F",
+    "PRIMARY_800": "#291D38",
+    "PRIMARY_900": "#1A1224",
+    "BRAND_260": "#E9D9FF",
+    "BRAND_360": "#D7B5FF",
+    "BRAND_500": "#A986D4",
+    "BRAND_560": "#8966B5",
+    "GREEN_360": "#8FD6B5",
+    "RED_400": "#F08AAE",
+    "YELLOW_300": "#E8C887"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/maxencebdr28-debug/Lavender-Tribal/main/fond.jpg",
+    "blur": 0,
+    "alpha": 0.9
+  }
+}
